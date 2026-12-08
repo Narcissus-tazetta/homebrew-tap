@@ -1,6 +1,6 @@
 cask "spatire" do
-  version "0.1.1"
-  sha256 "38d32140f779eb4591cbd6fc97408eb290e4615da4d84664c5baa0819b959aa0"
+  version "0.2.0"
+  sha256 "76eee55e5d9ad1e72c25326cc68739741ab4d43e6c90c8a48ccaa99eba3681c2"
 
   url "https://github.com/Narcissus-tazetta/Spatire/releases/download/v#{version}/Spatire-macos-v#{version}.zip"
   name "Spatire"
