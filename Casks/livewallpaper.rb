@@ -1,6 +1,6 @@
 cask "livewallpaper" do
-  version "1.5.3"
-  sha256 "96a3668b8386968aafff864ab096d7ef4054934b33315ef7b5ce2628c2817070"
+  version "1.5.4"
+  sha256 "ada0c4c48919da4e95deed5d8f9b1c7150edcbecdfa5727e6bf025a7a8c2f247"
 
   url "https://github.com/Narcissus-tazetta/LiveWallpaper/releases/download/v#{version}/LiveWallpaper-macos-v#{version}.zip"
   name "LiveWallpaper"
